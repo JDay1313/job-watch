@@ -14,6 +14,7 @@
   "Teamworks::f01ceb13-c03e-42a3-a2b5-6519b6b1f476"
  ],
  "https://intercollegiate.co/": [
+  "Intercollegiate::https://intercollegiate.co/job/assistant-ad-for-major-gifts-307163",
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-311800",
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletics-director-for-championship-resources-ap27-039-311788",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-311778",
@@ -21,9 +22,8 @@
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-311803",
   "Intercollegiate::https://intercollegiate.co/job/assistant-track-field-coach-311785",
   "Intercollegiate::https://intercollegiate.co/job/athletic-performance-dietitian-311786",
-  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
   "Intercollegiate::https://intercollegiate.co/job/coordinator-of-compliance-student-athlete-success-311810",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletics-compliance-308670",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-men-s-women-s-wrestling-head-coach-one-program-311811",
   "Intercollegiate::https://intercollegiate.co/job/executive-assistant-to-the-athletic-director-311777",
   "Intercollegiate::https://intercollegiate.co/job/head-volleyball-coach-311795",
@@ -41,18 +41,6 @@
  "https://www.teamworkonline.com/jobs-in-sports?employment_opportunity_search%5Bsort_by%5D=most_recent": [
   "TeamWork Online (all sports, newest)::2200924",
   "TeamWork Online (all sports, newest)::2201009",
-  "TeamWork Online (all sports, newest)::2201019",
-  "TeamWork Online (all sports, newest)::2201020",
-  "TeamWork Online (all sports, newest)::2201021",
-  "TeamWork Online (all sports, newest)::2201022",
-  "TeamWork Online (all sports, newest)::2201023",
-  "TeamWork Online (all sports, newest)::2201025",
-  "TeamWork Online (all sports, newest)::2201026",
-  "TeamWork Online (all sports, newest)::2201027",
-  "TeamWork Online (all sports, newest)::2201028",
-  "TeamWork Online (all sports, newest)::2201029",
-  "TeamWork Online (all sports, newest)::2201030",
-  "TeamWork Online (all sports, newest)::2201031",
   "TeamWork Online (all sports, newest)::2201032",
   "TeamWork Online (all sports, newest)::2201033",
   "TeamWork Online (all sports, newest)::2201034",
@@ -238,7 +226,19 @@
   "TeamWork Online (all sports, newest)::2201228",
   "TeamWork Online (all sports, newest)::2201229",
   "TeamWork Online (all sports, newest)::2201230",
-  "TeamWork Online (all sports, newest)::2201231"
+  "TeamWork Online (all sports, newest)::2201231",
+  "TeamWork Online (all sports, newest)::2201232",
+  "TeamWork Online (all sports, newest)::2201233",
+  "TeamWork Online (all sports, newest)::2201234",
+  "TeamWork Online (all sports, newest)::2201235",
+  "TeamWork Online (all sports, newest)::2201236",
+  "TeamWork Online (all sports, newest)::2201237",
+  "TeamWork Online (all sports, newest)::2201238",
+  "TeamWork Online (all sports, newest)::2201239",
+  "TeamWork Online (all sports, newest)::2201240",
+  "TeamWork Online (all sports, newest)::2201242",
+  "TeamWork Online (all sports, newest)::2201243",
+  "TeamWork Online (all sports, newest)::2201244"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -280,8 +280,6 @@
   "TeamWork Online (NFL teams)::2187325",
   "TeamWork Online (NFL teams)::2187609",
   "TeamWork Online (NFL teams)::2187823",
-  "TeamWork Online (NFL teams)::2187971",
-  "TeamWork Online (NFL teams)::2187972",
   "TeamWork Online (NFL teams)::2188285",
   "TeamWork Online (NFL teams)::2188451",
   "TeamWork Online (NFL teams)::2188593",
@@ -371,7 +369,9 @@
   "TeamWork Online (NFL teams)::2200819",
   "TeamWork Online (NFL teams)::2200913",
   "TeamWork Online (NFL teams)::2200972",
-  "TeamWork Online (NFL teams)::2201096"
+  "TeamWork Online (NFL teams)::2201096",
+  "TeamWork Online (NFL teams)::2201232",
+  "TeamWork Online (NFL teams)::2201233"
  ],
  "greenhouse:majorleaguebaseball": [
   "MLB League Office::4211246",
@@ -1499,15 +1499,15 @@
   "Dallas Cowboys::2200629"
  ],
  "https://jobs.dayforcehcm.com/en-US/greenbaypackers/CANDIDATEPORTAL#backup": [
-  "Green Bay Packers::2187971",
-  "Green Bay Packers::2187972",
   "Green Bay Packers::2192414",
   "Green Bay Packers::2193908",
   "Green Bay Packers::2197750",
   "Green Bay Packers::2197751",
   "Green Bay Packers::2197752",
   "Green Bay Packers::2198438",
-  "Green Bay Packers::2198568"
+  "Green Bay Packers::2198568",
+  "Green Bay Packers::2201232",
+  "Green Bay Packers::2201233"
  ],
  "https://jobs.dayforcehcm.com/bensonenterprises/SAINTSPELSCAREERS#backup": []
 }
