@@ -16,10 +16,10 @@
  ],
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-ad-for-major-gifts-307163",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-307557",
   "Intercollegiate::https://intercollegiate.co/job/assistant-basketball-coach-312119",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-football-operations-312139",
   "Intercollegiate::https://intercollegiate.co/job/assistant-strength-and-conditioning-coach-312140",
-  "Intercollegiate::https://intercollegiate.co/job/associate-senior-associate-athletics-director-of-development-303539",
   "Intercollegiate::https://intercollegiate.co/job/athletic-academic-program-specialist-sass-312163",
   "Intercollegiate::https://intercollegiate.co/job/club-wrestling-assistant-coach-312159",
   "Intercollegiate::https://intercollegiate.co/job/coordinator-of-facilities-event-operations-312122",
@@ -49,9 +49,6 @@
   "TeamWork Online (all sports, newest)::2201828",
   "TeamWork Online (all sports, newest)::2201829",
   "TeamWork Online (all sports, newest)::2202039",
-  "TeamWork Online (all sports, newest)::2202077",
-  "TeamWork Online (all sports, newest)::2202079",
-  "TeamWork Online (all sports, newest)::2202080",
   "TeamWork Online (all sports, newest)::2202081",
   "TeamWork Online (all sports, newest)::2202082",
   "TeamWork Online (all sports, newest)::2202083",
@@ -239,7 +236,10 @@
   "TeamWork Online (all sports, newest)::2202277",
   "TeamWork Online (all sports, newest)::2202278",
   "TeamWork Online (all sports, newest)::2202279",
-  "TeamWork Online (all sports, newest)::2202280"
+  "TeamWork Online (all sports, newest)::2202280",
+  "TeamWork Online (all sports, newest)::2202281",
+  "TeamWork Online (all sports, newest)::2202282",
+  "TeamWork Online (all sports, newest)::2202284"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -302,11 +302,9 @@
   "TeamWork Online (NFL teams)::2194317",
   "TeamWork Online (NFL teams)::2194366",
   "TeamWork Online (NFL teams)::2194382",
-  "TeamWork Online (NFL teams)::2194821",
   "TeamWork Online (NFL teams)::2194963",
   "TeamWork Online (NFL teams)::2195064",
   "TeamWork Online (NFL teams)::2195376",
-  "TeamWork Online (NFL teams)::2195447",
   "TeamWork Online (NFL teams)::2195462",
   "TeamWork Online (NFL teams)::2195652",
   "TeamWork Online (NFL teams)::2195653",
@@ -319,7 +317,6 @@
   "TeamWork Online (NFL teams)::2196333",
   "TeamWork Online (NFL teams)::2196680",
   "TeamWork Online (NFL teams)::2196869",
-  "TeamWork Online (NFL teams)::2197165",
   "TeamWork Online (NFL teams)::2197294",
   "TeamWork Online (NFL teams)::2197305",
   "TeamWork Online (NFL teams)::2197675",
@@ -1362,11 +1359,11 @@
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/associate-video-editor/391/104085797808",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/finance-intern-summer-2027/391/104148136096",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/production-coordinator/391/104094608704",
+  "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/senior-production-coordinator/391/104204226128",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/sr-studio-operator-studio-ops/391/102807173136",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/california/recurring-remote-security/391/103794204720",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/charlotte/production-coordinator/391/103772521648",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/connecticut/recurring-remote-hair-and-makeup-artist/391/104124366912",
-  "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/los-angeles/associate-director-i/391/103790057440",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/missouri/remote-production-support/391/104137176400",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/rhode-island/remote-associate-director/391/104137179808"
  ],
@@ -1381,8 +1378,7 @@
  ],
  "https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d07c5da337017c9998a2cb1623": [
   "Cincinnati Reds::8a78839ea2397fdc01a23d2d75247727",
-  "Cincinnati Reds::8a78839fa0f425e701a0f93864655403",
-  "Cincinnati Reds::8a78859ea1ccde1401a1e5821d5a48dd"
+  "Cincinnati Reds::8a78839fa0f425e701a0f93864655403"
  ],
  "https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d08b729b3e018b72dc67f6007f": [
   "Minnesota Twins::8a7885aca0abfc6901a0cf18303c0159",
