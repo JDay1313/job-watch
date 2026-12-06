@@ -21,7 +21,7 @@
   "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/athletic-subject-tutor-non-student-312297",
   "Intercollegiate::https://intercollegiate.co/job/athletic-subject-tutor-student-assistant-312298",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
+  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
   "Intercollegiate::https://intercollegiate.co/job/director-of-roster-evaluation-312314",
   "Intercollegiate::https://intercollegiate.co/job/football-support-staff-multiple-positions-312312",
   "Intercollegiate::https://intercollegiate.co/job/head-football-coach-312464",
@@ -44,12 +44,6 @@
   "TeamWork Online (all sports, newest)::2201329",
   "TeamWork Online (all sports, newest)::2201681",
   "TeamWork Online (all sports, newest)::2202039",
-  "TeamWork Online (all sports, newest)::2202117",
-  "TeamWork Online (all sports, newest)::2202118",
-  "TeamWork Online (all sports, newest)::2202120",
-  "TeamWork Online (all sports, newest)::2202121",
-  "TeamWork Online (all sports, newest)::2202122",
-  "TeamWork Online (all sports, newest)::2202123",
   "TeamWork Online (all sports, newest)::2202124",
   "TeamWork Online (all sports, newest)::2202125",
   "TeamWork Online (all sports, newest)::2202126",
@@ -239,7 +233,13 @@
   "TeamWork Online (all sports, newest)::2202356",
   "TeamWork Online (all sports, newest)::2202357",
   "TeamWork Online (all sports, newest)::2202358",
-  "TeamWork Online (all sports, newest)::2202359"
+  "TeamWork Online (all sports, newest)::2202359",
+  "TeamWork Online (all sports, newest)::2202361",
+  "TeamWork Online (all sports, newest)::2202362",
+  "TeamWork Online (all sports, newest)::2202363",
+  "TeamWork Online (all sports, newest)::2202364",
+  "TeamWork Online (all sports, newest)::2202365",
+  "TeamWork Online (all sports, newest)::2202366"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -1082,7 +1082,6 @@
   "Sportradar::744000159644599",
   "Sportradar::744000160131979",
   "Sportradar::744000160238119",
-  "Sportradar::744000160581511",
   "Sportradar::744000160798845",
   "Sportradar::744000160833376",
   "Sportradar::744000160915461",
@@ -1139,7 +1138,8 @@
   "Sportradar::744000165246219",
   "Sportradar::744000165246269",
   "Sportradar::744000165256064",
-  "Sportradar::744000165262709"
+  "Sportradar::744000165262709",
+  "Sportradar::744000165543759"
  ],
  "greenhouse:prizepicks": [
   "PrizePicks::7618741003",
