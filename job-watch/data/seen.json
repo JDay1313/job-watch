@@ -21,7 +21,7 @@
   "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/athletic-subject-tutor-non-student-312297",
   "Intercollegiate::https://intercollegiate.co/job/athletic-subject-tutor-student-assistant-312298",
-  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-roster-evaluation-312314",
   "Intercollegiate::https://intercollegiate.co/job/football-support-staff-multiple-positions-312312",
   "Intercollegiate::https://intercollegiate.co/job/head-football-coach-312464",
@@ -45,8 +45,6 @@
   "TeamWork Online (all sports, newest)::2201681",
   "TeamWork Online (all sports, newest)::2202039",
   "TeamWork Online (all sports, newest)::2202124",
-  "TeamWork Online (all sports, newest)::2202125",
-  "TeamWork Online (all sports, newest)::2202126",
   "TeamWork Online (all sports, newest)::2202127",
   "TeamWork Online (all sports, newest)::2202128",
   "TeamWork Online (all sports, newest)::2202129",
@@ -239,7 +237,9 @@
   "TeamWork Online (all sports, newest)::2202363",
   "TeamWork Online (all sports, newest)::2202364",
   "TeamWork Online (all sports, newest)::2202365",
-  "TeamWork Online (all sports, newest)::2202366"
+  "TeamWork Online (all sports, newest)::2202366",
+  "TeamWork Online (all sports, newest)::2202367",
+  "TeamWork Online (all sports, newest)::2202368"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -843,15 +843,12 @@
  ],
  "https://rangersmlb.wd5.myworkdayjobs.com/en-US/Rangers": [
   "Texas Rangers::/job/Arlington-TX/ADA-Shuttle-Driver_R2098",
-  "Texas Rangers::/job/Arlington-TX/Area-Scout--Alabama--Mississippi-and-West-Tennessee-_R2402",
   "Texas Rangers::/job/Arlington-TX/Ball-Girls_R2438",
   "Texas Rangers::/job/Arlington-TX/Data-Apprentice_R2405",
   "Texas Rangers::/job/Arlington-TX/Database-Administrator_R2432",
-  "Texas Rangers::/job/Arlington-TX/Electrician_R2322-1",
   "Texas Rangers::/job/Arlington-TX/Event-Conversion-Staff---Part-Time_R1969",
   "Texas Rangers::/job/Arlington-TX/Event-Security_R2133",
   "Texas Rangers::/job/Arlington-TX/Field-Crew_R2433-1",
-  "Texas Rangers::/job/Arlington-TX/General-Maintenance-Technician_R2365-1",
   "Texas Rangers::/job/Arlington-TX/HVAC-Technician--Maintenance_R2401",
   "Texas Rangers::/job/Arlington-TX/IT-Technical-Administrator_R2436",
   "Texas Rangers::/job/Arlington-TX/Minor-League-Athletic-Trainer_R2430-1",
@@ -862,8 +859,7 @@
   "Texas Rangers::/job/Arlington-TX/Seasonal-Ballpark-Entertainment-Control-Room_R2005",
   "Texas Rangers::/job/Arlington-TX/Six-Shooter_R2396-1",
   "Texas Rangers::/job/Arlington-TX/Toll-Attendant_R2100",
-  "Texas Rangers::/job/Dallas-TX/Part-Time-Youth-Academy-Coach_R2387",
-  "Texas Rangers::/job/Surprise-AZ/Complex-Athletic-Trainer_R2423"
+  "Texas Rangers::/job/Dallas-TX/Part-Time-Youth-Academy-Coach_R2387"
  ],
  "greenhouse:athleticsbaseballops": [
   "Athletics (Baseball Ops)::8841934002",
