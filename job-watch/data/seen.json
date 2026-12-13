@@ -12,26 +12,26 @@
   "Teamworks::e07cdd09-6ad9-47c2-9322-3766405c3473"
  ],
  "https://intercollegiate.co/": [
-  "Intercollegiate::https://intercollegiate.co/job/assistant-athletics-trainer-313249",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-for-men-s-tennis-313260",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-for-women-s-tennis-313262",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-men-s-soccer-313250",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-volleyball-313314",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-women-s-soccer-313276",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-media-relations-athletics-313287",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-compliance-313254",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-sports-medicine-313283",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-strength-and-conditioning-coach-football-313256",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-women-s-basketball-coach-313259",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-313309",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-volleyball-coach-313308",
   "Intercollegiate::https://intercollegiate.co/job/associate-athletics-director-sports-medicine-313284",
-  "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/asst-director-sports-medicine-313294",
   "Intercollegiate::https://intercollegiate.co/job/athletic-academic-support-coordinator-313293",
   "Intercollegiate::https://intercollegiate.co/job/athletic-trainer-men-s-soccer-313261",
-  "Intercollegiate::https://intercollegiate.co/job/bryce-chase-63-offensive-coordinator-men-s-lacrosse-313248",
+  "Intercollegiate::https://intercollegiate.co/job/athletics-human-resources-coordinator-313313",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-athletics-compliance-308670",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-fan-experience-and-engagement-313257",
-  "Intercollegiate::https://intercollegiate.co/job/football-support-staff-multiple-positions-313238",
-  "Intercollegiate::https://intercollegiate.co/job/learning-specialist-student-athlete-313281"
+  "Intercollegiate::https://intercollegiate.co/job/head-coach-volleyball-313315",
+  "Intercollegiate::https://intercollegiate.co/job/learning-specialist-student-athlete-313281",
+  "Intercollegiate::https://intercollegiate.co/job/men-s-head-soccer-coach-part-time-313311",
+  "Intercollegiate::https://intercollegiate.co/job/women-s-head-soccer-coach-part-time-313310",
+  "Intercollegiate::https://intercollegiate.co/job/women-s-head-volleyball-coach-part-time-313312"
  ],
  "https://ncaamarket.ncaa.org/jobs?keywords=&place=": [
   "NCAA Market::change-8df923f12ca8"
@@ -40,11 +40,6 @@
   "TeamWork Online (all sports, newest)::2200529",
   "TeamWork Online (all sports, newest)::2202381",
   "TeamWork Online (all sports, newest)::2203162",
-  "TeamWork Online (all sports, newest)::2203224",
-  "TeamWork Online (all sports, newest)::2203225",
-  "TeamWork Online (all sports, newest)::2203226",
-  "TeamWork Online (all sports, newest)::2203227",
-  "TeamWork Online (all sports, newest)::2203228",
   "TeamWork Online (all sports, newest)::2203230",
   "TeamWork Online (all sports, newest)::2203231",
   "TeamWork Online (all sports, newest)::2203232",
@@ -96,7 +91,6 @@
   "TeamWork Online (all sports, newest)::2203281",
   "TeamWork Online (all sports, newest)::2203282",
   "TeamWork Online (all sports, newest)::2203283",
-  "TeamWork Online (all sports, newest)::2203284",
   "TeamWork Online (all sports, newest)::2203285",
   "TeamWork Online (all sports, newest)::2203286",
   "TeamWork Online (all sports, newest)::2203287",
@@ -236,7 +230,13 @@
   "TeamWork Online (all sports, newest)::2203443",
   "TeamWork Online (all sports, newest)::2203444",
   "TeamWork Online (all sports, newest)::2203445",
-  "TeamWork Online (all sports, newest)::2203446"
+  "TeamWork Online (all sports, newest)::2203446",
+  "TeamWork Online (all sports, newest)::2203447",
+  "TeamWork Online (all sports, newest)::2203448",
+  "TeamWork Online (all sports, newest)::2203449",
+  "TeamWork Online (all sports, newest)::2203450",
+  "TeamWork Online (all sports, newest)::2203451",
+  "TeamWork Online (all sports, newest)::2203452"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -681,9 +681,7 @@
   "Toronto Blue Jays::392",
   "Toronto Blue Jays::394",
   "Toronto Blue Jays::404",
-  "Toronto Blue Jays::405",
   "Toronto Blue Jays::406",
-  "Toronto Blue Jays::407",
   "Toronto Blue Jays::408",
   "Toronto Blue Jays::409",
   "Toronto Blue Jays::410",
@@ -1139,7 +1137,9 @@
   "Sportradar::744000166659959",
   "Sportradar::744000166660278",
   "Sportradar::744000166661162",
-  "Sportradar::744000166662651"
+  "Sportradar::744000166662651",
+  "Sportradar::744000166824289",
+  "Sportradar::744000166825409"
  ],
  "greenhouse:prizepicks": [
   "PrizePicks::7768364003",
