@@ -13,20 +13,20 @@
  ],
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-for-men-s-tennis-313260",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-for-women-s-tennis-313262",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-volleyball-313314",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-women-s-soccer-313276",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-media-relations-athletics-313287",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-sports-medicine-313283",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-313309",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-women-s-track-and-field-coach-and-facilities-assistant-313331",
   "Intercollegiate::https://intercollegiate.co/job/assistant-volleyball-coach-313308",
   "Intercollegiate::https://intercollegiate.co/job/associate-athletics-director-sports-medicine-313284",
   "Intercollegiate::https://intercollegiate.co/job/asst-director-sports-medicine-313294",
   "Intercollegiate::https://intercollegiate.co/job/athletic-academic-support-coordinator-313293",
   "Intercollegiate::https://intercollegiate.co/job/athletic-trainer-men-s-soccer-313261",
   "Intercollegiate::https://intercollegiate.co/job/athletics-human-resources-coordinator-313313",
+  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
   "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletics-compliance-308670",
   "Intercollegiate::https://intercollegiate.co/job/head-coach-volleyball-313315",
   "Intercollegiate::https://intercollegiate.co/job/learning-specialist-student-athlete-313281",
   "Intercollegiate::https://intercollegiate.co/job/men-s-head-soccer-coach-part-time-313311",
@@ -40,8 +40,6 @@
   "TeamWork Online (all sports, newest)::2200529",
   "TeamWork Online (all sports, newest)::2202381",
   "TeamWork Online (all sports, newest)::2203162",
-  "TeamWork Online (all sports, newest)::2203230",
-  "TeamWork Online (all sports, newest)::2203231",
   "TeamWork Online (all sports, newest)::2203232",
   "TeamWork Online (all sports, newest)::2203233",
   "TeamWork Online (all sports, newest)::2203234",
@@ -50,8 +48,6 @@
   "TeamWork Online (all sports, newest)::2203237",
   "TeamWork Online (all sports, newest)::2203238",
   "TeamWork Online (all sports, newest)::2203239",
-  "TeamWork Online (all sports, newest)::2203240",
-  "TeamWork Online (all sports, newest)::2203241",
   "TeamWork Online (all sports, newest)::2203242",
   "TeamWork Online (all sports, newest)::2203243",
   "TeamWork Online (all sports, newest)::2203244",
@@ -236,7 +232,11 @@
   "TeamWork Online (all sports, newest)::2203449",
   "TeamWork Online (all sports, newest)::2203450",
   "TeamWork Online (all sports, newest)::2203451",
-  "TeamWork Online (all sports, newest)::2203452"
+  "TeamWork Online (all sports, newest)::2203452",
+  "TeamWork Online (all sports, newest)::2203453",
+  "TeamWork Online (all sports, newest)::2203454",
+  "TeamWork Online (all sports, newest)::2203455",
+  "TeamWork Online (all sports, newest)::2203456"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -899,6 +899,7 @@
   "Arizona Cardinals::621256bc-7afe-41c0-bc6b-d186f87f7fe9",
   "Arizona Cardinals::8a739aca-fb4a-4f31-801a-73bf95b512f3",
   "Arizona Cardinals::acc00a72-f2e7-4c26-a7e8-a5b0a60d8716",
+  "Arizona Cardinals::cfc178e2-2e22-438d-9fab-5475c5a96442",
   "Arizona Cardinals::e5814799-28d9-46fb-8614-761dbe66fb98",
   "Arizona Cardinals::e6ec3889-fb6c-4bdb-af87-c617d96c837c",
   "Arizona Cardinals::eb601208-964a-4259-a377-44a2f56e4870"
@@ -926,7 +927,6 @@
  "https://recruiting.ultipro.com/HOC10001BFLO/JobBoard/fe63f75a-e850-45d2-8772-63a210927fdc/?q=&o=postedDateDesc": [],
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0103272e-a631-4293-97b2-7da68f74bc1f&ccId=19000101_000001&type=MP&lang=en_US": [],
  "https://clevelandbrowns.isolvedhire.com/jobs/": [
-  "Cleveland Browns::https://clevelandbrowns.isolvedhire.com/jobs/1890198",
   "Cleveland Browns::https://clevelandbrowns.isolvedhire.com/jobs/1903521"
  ],
  "greenhouse:denverbroncosteamllc": [
@@ -1139,7 +1139,8 @@
   "Sportradar::744000166661162",
   "Sportradar::744000166662651",
   "Sportradar::744000166824289",
-  "Sportradar::744000166825409"
+  "Sportradar::744000166825409",
+  "Sportradar::744000166907939"
  ],
  "greenhouse:prizepicks": [
   "PrizePicks::7768364003",
