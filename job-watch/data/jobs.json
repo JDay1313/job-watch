@@ -1,5 +1,515 @@
 [
  {
+  "key": "FanDuel::8488247",
+  "company": "FanDuel",
+  "title": "Senior Machine Learning Engineer",
+  "url": "https://www.fanduel.careers/open-positions?gh_jid=8488247",
+  "location": "Atlanta, Georgia, United States",
+  "description": "THE POSITION Our roster has an opening with your name on it We are looking for a Senior Applied AI Engineer to build and ship the applied AI systems that help FanDuel use data and AI to solve real business problems. AI Solutions sits within the Data…",
+  "posted": "2026-12-17T09:45:36-05:00",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Sportradar::744000167658809",
+  "company": "Sportradar",
+  "title": "Junior Software Engineer",
+  "url": "https://jobs.smartrecruiters.com/Sportradar/744000167658809",
+  "location": "Mostar, ba",
+  "description": "Full-time",
+  "posted": "2026-12-17T12:09:40.875Z",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "FanGraphs Job Postings::https://blogs.fangraphs.com/instagraphs/job-posting-athletics-multiple-openings-2/",
+  "company": "FanGraphs Job Postings",
+  "title": "Athletics – Multiple Openings",
+  "url": "https://blogs.fangraphs.com/instagraphs/job-posting-athletics-multiple-openings-2/",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "FanGraphs Job Postings::https://blogs.fangraphs.com/instagraphs/job-posting-washington-nationals-analyst-baseball-sciences/",
+  "company": "FanGraphs Job Postings",
+  "title": "Washington Nationals – Analyst, Baseball Sciences",
+  "url": "https://blogs.fangraphs.com/instagraphs/job-posting-washington-nationals-analyst-baseball-sciences/",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
+  "company": "Intercollegiate",
+  "title": "Assistant Director of Sports Medicine",
+  "url": "https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/assistant-women-s-soccer-coach-313826",
+  "company": "Intercollegiate",
+  "title": "Assistant Women’s Soccer Coach",
+  "url": "https://intercollegiate.co/job/assistant-women-s-soccer-coach-313826",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/food-service-worker-313821",
+  "company": "Intercollegiate",
+  "title": "Food Service Worker ($12/hr)",
+  "url": "https://intercollegiate.co/job/food-service-worker-313821",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/athletic-training-intern-313820",
+  "company": "Intercollegiate",
+  "title": "Athletic Training Intern ($20,000-$500,000/yr)",
+  "url": "https://intercollegiate.co/job/athletic-training-intern-313820",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/offensive-coordinator-football-assistant-coach-quarterbacks-313819",
+  "company": "Intercollegiate",
+  "title": "Offensive Coordinator Football & Assistant Coach Quarterbacks",
+  "url": "https://intercollegiate.co/job/offensive-coordinator-football-assistant-coach-quarterbacks-313819",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/avp-athletics-revenue-strategy-313818",
+  "company": "Intercollegiate",
+  "title": "AVP Athletics Revenue Strategy",
+  "url": "https://intercollegiate.co/job/avp-athletics-revenue-strategy-313818",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/head-coach-volleyball-313815",
+  "company": "Intercollegiate",
+  "title": "Head Coach, Volleyball",
+  "url": "https://intercollegiate.co/job/head-coach-volleyball-313815",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-313814",
+  "company": "Intercollegiate",
+  "title": "Assistant Football Coach",
+  "url": "https://intercollegiate.co/job/assistant-football-coach-313814",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/pro-career-institute-uk-athletics-student-athlete-internship-313813",
+  "company": "Intercollegiate",
+  "title": "PRO Career Institute (UK Athletics Student-Athlete Internship) ($15/hr)",
+  "url": "https://intercollegiate.co/job/pro-career-institute-uk-athletics-student-athlete-internship-313813",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/athletic-trainer-outreach-ukhc-313812",
+  "company": "Intercollegiate",
+  "title": "Athletic Trainer Outreach/UKHC ($48,360-$81,328/yr)",
+  "url": "https://intercollegiate.co/job/athletic-trainer-outreach-ukhc-313812",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/student-photographer-assistant-313811",
+  "company": "Intercollegiate",
+  "title": "Student Photographer Assistant",
+  "url": "https://intercollegiate.co/job/student-photographer-assistant-313811",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/graduate-assistant-ex-313810",
+  "company": "Intercollegiate",
+  "title": "Graduate Assistant (EX)",
+  "url": "https://intercollegiate.co/job/graduate-assistant-ex-313810",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/professional-athletic-performance-intern-313809",
+  "company": "Intercollegiate",
+  "title": "Professional Athletic Performance Intern",
+  "url": "https://intercollegiate.co/job/professional-athletic-performance-intern-313809",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/director-assistant-a-d-business-finance-313808",
+  "company": "Intercollegiate",
+  "title": "Director/Assistant A.D., Business & Finance",
+  "url": "https://intercollegiate.co/job/director-assistant-a-d-business-finance-313808",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/athletics-mental-health-clinician-313807",
+  "company": "Intercollegiate",
+  "title": "Athletics Mental Health Clinician",
+  "url": "https://intercollegiate.co/job/athletics-mental-health-clinician-313807",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/assistant-coach-women-s-soccer-313806",
+  "company": "Intercollegiate",
+  "title": "ASSISTANT COACH WOMEN'S SOCCER",
+  "url": "https://intercollegiate.co/job/assistant-coach-women-s-soccer-313806",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/academic-counselor-lacrosse-313795",
+  "company": "Intercollegiate",
+  "title": "Academic Counselor, Lacrosse ($50,000-$59,999/yr)",
+  "url": "https://intercollegiate.co/job/academic-counselor-lacrosse-313795",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-championship-resources-development-ap27-039-313796",
+  "company": "Intercollegiate",
+  "title": "Assistant Director of Championship Resources (Development) (AP27-039)",
+  "url": "https://intercollegiate.co/job/assistant-director-of-championship-resources-development-ap27-039-313796",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Intercollegiate::https://intercollegiate.co/job/associate-athletics-director-compliance-313790",
+  "company": "Intercollegiate",
+  "title": "Associate Athletics Director, Compliance ($56,500-$67,000/yr)",
+  "url": "https://intercollegiate.co/job/associate-athletics-director-compliance-313790",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204209",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "2027 Usher",
+  "url": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-usher-2204209",
+  "location": "Boston, MA",
+  "description": "Boston Red Sox · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204207",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "2027 Turnstile Maintenance Staff Member",
+  "url": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-turnstile-maintenance-staff-member-2204207",
+  "location": "Boston, MA",
+  "description": "Boston Red Sox · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204208",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Senior Manager, Ticket Sales",
+  "url": "https://www.teamworkonline.com/hockey-jobs/theahl/lehigh-valley-phantoms-/senior-manager-ticket-sales-2204208",
+  "location": "Allentown, PA",
+  "description": "Lehigh Valley Phantoms · Manager",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204206",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Events Intern",
+  "url": "https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/events-intern-2204206",
+  "location": "Chicago, IL",
+  "description": "Chicago Fire · Intern",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204205",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Staff Accountant",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/staff-accountant-2204205",
+  "location": "Melbourne, FL",
+  "description": "Legends Global · Entry Level",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204203",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "2027 Ticket Taker",
+  "url": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-ticket-taker-2204203",
+  "location": "Boston, MA",
+  "description": "Boston Red Sox · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204042",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Performance Scientist",
+  "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/gotham-fc-jobs/performance-scientist-2204042",
+  "location": "Whippany, NJ",
+  "description": "NJ/NY Gotham FC · Manager",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204043",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Performance Fitness Coach",
+  "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/gotham-fc-jobs/performance-fitness-coach-2204043",
+  "location": "Whippany, NJ",
+  "description": "NJ/NY Gotham FC · Director",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204202",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Director, Corporate Partnerships",
+  "url": "https://www.teamworkonline.com/baseball-jobs/internationalleague/louisville-bats/director-corporate-partnerships-2204202",
+  "location": "Louisville, KY",
+  "description": "Louisville Bats (Diamond Baseball Holdings) · Manager",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204201",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Game Day Operations",
+  "url": "https://www.teamworkonline.com/soccer-jobs/usl-soccer-jobs/one-knoxville-jobs/game-day-operations-2204201",
+  "location": "Knoxville, TN",
+  "description": "One Knoxville · Intern",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204195",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Assistant Groundskeeper/Turf Manager",
+  "url": "https://www.teamworkonline.com/baseball-jobs/carolinaleague/charleston-riverdogs/assistant-groundskeeper-turf-manager-2204195",
+  "location": "Charleston, SC",
+  "description": "Charleston Riverdogs · Manager",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204199",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Concessions Supervisor | Part-Time | PayPal Park",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/concessions-supervisor-part-time-paypal-park-2204199",
+  "location": "San Jose, CA",
+  "description": "Oak View Group · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204198",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Premium Suites Runner | Part-Time | Augusta Green Jackets (SRP Park)",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/premium-suites-runner-part-time-augusta-green-jackets-srp-park-2204198",
+  "location": "North Augusta, SC",
+  "description": "Oak View Group · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204197",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Usher| Part-Time| Bismarck Event Center",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/usher-part-time-bismarck-event-center-2204197",
+  "location": "Bismarck, ND",
+  "description": "Oak View Group · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204196",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Warehouse Worker | Part-Time | Zoo Tampa at Lowry Park",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/warehouse-worker-part-time-zoo-tampa-at-lowry-park-2204196",
+  "location": "Tampa, FL",
+  "description": "Oak View Group · Part Time",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204194",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Strength and Conditioning Specialist",
+  "url": "https://www.teamworkonline.com/live-event-jobs/liveeventjobs/vfg-jobs/strength-and-conditioning-specialist-2204194",
+  "location": "LEWISVILLE, TX",
+  "description": "VFG Sports Performance · Entry Level",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204193",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "2027 General Internship",
+  "url": "https://www.teamworkonline.com/baseball-jobs/southatlanticleague/hickory-crawdads-jobs/2027-general-internship-2204193",
+  "location": "Hickory, NC",
+  "description": "Hickory Crawdads · Intern",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204160",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Recruitment Manager APAC",
+  "url": "https://www.teamworkonline.com/agency-jobs/img-jobs/img-jobs/recruitment-manager-apac-2204160",
+  "location": "Singapore, Singapore",
+  "description": "IMG · Manager",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204159",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Solution Architect (d/f/m)",
+  "url": "https://www.teamworkonline.com/sports-technology-jobs/vivenu-jobs/vivenu/solution-architect-d-f-m-2204159",
+  "location": "Düsseldorf, Germany",
+  "description": "vivenu · Director",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598133",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Security Premium Seating Staff",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598133",
+  "location": "TeamOps - Foxborough, MA 02035",
+  "description": "SUMMARY: A Premium Seating Staff member is the embodiment of New England hospitality and will strive to positively represent Gillette Stadium throug...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598116",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "End User Experience Analyst",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598116",
+  "location": "Kraft Group - Foxborough, MA 02035",
+  "description": "SUMMARY The Helpdesk Technician is the front line of defense for end user issues, The Helpdesk Technician is responsible for responding to us...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598102",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Audio Visual Services and Sales Senior Manager",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598102",
+  "location": "Kraft Sports and Entertainment - Foxborough, MA 02035",
+  "description": "SUMMARY: This position is responsible for managing the functions audio-visual service team. In partnership with events planning, the Sr Manager and ...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598087",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Security - Patriot Place Patrol",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598087",
+  "location": "TeamOps - Foxborough, MA 02035",
+  "description": "SUMMARY: This position is responsible for preserving the integrity, safety and security of the campus by patrolling its interior and exterior perime...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598072",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Hawker",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598072",
+  "location": "NPS - Foxborough, MA 02035",
+  "description": "SUMMARY: The Hawker is responsible for the safe service of food and beverages in a mobile capacity while providing exceptional service. They mus...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598059",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Beer Pourer",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598059",
+  "location": "NPS - Foxborough, MA 02035",
+  "description": "SUMMARY: The Beer Pourer is responsible for the safe service of all beverages, both alcoholic and non-alcoholic. They must be personable, p...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "New England Patriots (Kraft Group)::598046",
+  "company": "New England Patriots (Kraft Group)",
+  "title": "Parking Cashier",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=598046",
+  "location": "Kraft Sports and Entertainment - Foxborough, MA 02035",
+  "description": "SUMMARY The primary function of this position is to accept payment from customers for parking services and facilitate the flow of traffic through...",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/connecticut/recurring-remote-hair-and-makeup-artist/391/104124366912",
+  "company": "ESPN (Disney Careers)",
+  "title": "Recurring Remote Hair & Makeup Artist ESPN Connecticut Dec. 03, 2026",
+  "url": "https://www.disneycareers.com/en/job/connecticut/recurring-remote-hair-and-makeup-artist/391/104124366912",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
+  "key": "Minnesota Twins::8a78839ea2397fdc01a284969b655400",
+  "company": "Minnesota Twins",
+  "title": "Services Associate",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a78839ea2397fdc01a284969b655400&source=&lang=en",
+  "location": "Minneapolis, MN",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-17T15:32:40+00:00"
+ },
+ {
   "key": "TeamWork Online (all sports, newest)::2204158",
   "company": "TeamWork Online (all sports, newest)",
   "title": "Daily Program/ Membership Commissioner",
@@ -9486,516 +9996,6 @@
   "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/culinary-supervisor-2203284",
   "location": "Fishers, IN",
   "description": "Legends Global · Manager",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2200529",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "GWINtern - Seasonal Internship",
-  "url": "https://www.teamworkonline.com/baseball-jobs/internationalleague/gwinnett-braves/gwintern-seasonal-internship-2200529",
-  "location": "Lawrenceville, GA",
-  "description": "Gwinnett Stripers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203282",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Sales Coordinator & Operations, Corporate Partnerships",
-  "url": "https://www.teamworkonline.com/college-jobs/collegesportsjobs/rutgers-university/sales-coordinator-operations-corporate-partnerships-2203282",
-  "location": "Piscataway, NJ",
-  "description": "Rutgers University · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203238",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Marketing & Creative Content",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-marketing-creative-content-2203238",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203237",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Client Services",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-client-services-2203237",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203283",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Account Executive, Inside Sales",
-  "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/ilitch-sports-ent/account-executive-inside-sales-2203283",
-  "location": "Detroit, MI",
-  "description": "Ilitch Sports + Entertainment · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203235",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Promotions",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-promotions-2203235",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203281",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Production Coordinator, European Tour Productions",
-  "url": "https://www.teamworkonline.com/agency-jobs/img-jobs/img-jobs/production-coordinator-european-tour-productions-2203281",
-  "location": "Uxbridge, United Kingdom",
-  "description": "IMG · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203279",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Risk Management Coordinator",
-  "url": "https://www.teamworkonline.com/baseball-jobs/texasbaseball/texas-rangers/risk-management-coordinator-2203279",
-  "location": "Arlington, TX",
-  "description": "Texas Rangers · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203278",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Paralegal",
-  "url": "https://www.teamworkonline.com/baseball-jobs/texasbaseball/texas-rangers/paralegal-2203278",
-  "location": "Arlington, TX",
-  "description": "Texas Rangers · Manager",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203266",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Director Partnership Marketing",
-  "url": "https://www.teamworkonline.com/college-jobs/collegesportsjobs/rutgers-university/director-partnership-marketing-2203266",
-  "location": "Piscataway, NJ",
-  "description": "Rutgers University · Director",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203277",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Food & Beverage Intern | Part-Time | Augusta Green Jackets (SRP Park)",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/food-beverage-intern-part-time-augusta-green-jackets-srp-park-2203277",
-  "location": "North Augusta, SC",
-  "description": "Oak View Group · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203276",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Concession Stand Attendant | Seasonal Part-Time | Heart of Oklahoma Exposition Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/concession-stand-attendant-seasonal-part-time-heart-of-oklahoma-exposition-center-2203276",
-  "location": "Shawnee, OK",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203274",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Concessions Cook | Part-Time | Bismarck Event Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/concessions-cook-part-time-bismarck-event-center-2203274",
-  "location": "Bismarck, ND",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203275",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Concessions Stand Attendant | Part-Time | Bismarck Event Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/concessions-stand-attendant-part-time-bismarck-event-center-2203275",
-  "location": "Bismarck, ND",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203273",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Beverage Supervisor | Part-Time | Iowa Events Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/beverage-supervisor-part-time-iowa-events-center-2203273",
-  "location": "Des Moines, IA",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203272",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "AV Technician | Part-Time | Moody Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/av-technician-part-time-moody-center-2203272",
-  "location": "Austin, TX",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203271",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Event Staff | Part-Time |Tsongas Center (UMass - Lowell)",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/event-staff-part-time-tsongas-center-umass-lowell-2203271",
-  "location": "Lowell, MA",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203268",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Post Event Sweeper | Part-Time | PPG Paints Arena",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/post-event-sweeper-part-time-ppg-paints-arena-2203268",
-  "location": "Pittsburgh, PA",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203269",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Bartender | Part-Time | Fort Smith Convention Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/bartender-part-time-fort-smith-convention-center-2203269",
-  "location": "Fort Smith, AR",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203270",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Dishwasher | Part-Time | Fort Smith Convention Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/dishwasher-part-time-fort-smith-convention-center-2203270",
-  "location": "Fort Smith, AR",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203267",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Prep Cook | Part-Time | Broadmoor World Arena and Pikes Peak Center",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/oakview-group-/ovg-corporate/prep-cook-part-time-broadmoor-world-arena-and-pikes-peak-center-2203267",
-  "location": "Colorado Springs, CO",
-  "description": "Oak View Group · Part Time",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203234",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Stadium Operations",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-stadium-operations-2203234",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203233",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Media & Communications",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-media-communications-2203233",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203232",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Associate, Grounds Seasonal",
-  "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-grounds-seasonal-2203232",
-  "location": "Papillion, NE",
-  "description": "Omaha Storm Chasers · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203265",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship - Hybrid Digital Marketing Intern",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-hybrid-digital-marketing-intern-2203265",
-  "location": "Orlando , FL",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203264",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203264",
-  "location": "Newark, NJ",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203263",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203263",
-  "location": "Atlanta , GA",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203262",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203262",
-  "location": "Philadelphia, PA",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203261",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203261",
-  "location": "Columbia, SC",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203260",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203260",
-  "location": "Bloomington, IN",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203259",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203259",
-  "location": "Savannah, GA",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203258",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Spring 2027 Internship- Golf Tournament Operations-FREE TRAVEL and HOUSING",
-  "url": "https://www.teamworkonline.com/golf-tennis-jobs/hjgt-jobs/hurricane-junior-golf-tour/spring-2027-internship-golf-tournament-operations-free-travel-and-housing-2203258",
-  "location": "Orlando, FL",
-  "description": "Hurricane Junior Golf Tour · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203255",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Toledo Complex Food & Beverage - Concessions Supervisor",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/toledo-complex-food-beverage-concessions-supervisor-2203255",
-  "location": "Toledo, OH",
-  "description": "Legends Global · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203256",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Toledo Complex Food & Beverage - Warehouse Supervisor",
-  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/toledo-complex-food-beverage-warehouse-supervisor-2203256",
-  "location": "Toledo, OH",
-  "description": "Legends Global · Manager",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203253",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Partnership Marketing Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/partnership-marketing-intern-2027-2028-season-2203253",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2202381",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Marketing Manager",
-  "url": "https://www.teamworkonline.com/hockey-jobs/echl/echl-league-office/marketing-manager-2202381",
-  "location": "Shrewsbury, NJ",
-  "description": "ECHL League Office · Manager",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203252",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Commercial Finance Executive",
-  "url": "https://www.teamworkonline.com/agency-jobs/img-jobs/img-jobs/commercial-finance-executive-2203252",
-  "location": "London, United Kingdom",
-  "description": "IMG · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203251",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Assistant Producer, European Tour Productions",
-  "url": "https://www.teamworkonline.com/agency-jobs/img-jobs/img-jobs/assistant-producer-european-tour-productions-2203251",
-  "location": "Uxbridge, United Kingdom",
-  "description": "IMG · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203239",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Partnerships Manager",
-  "url": "https://www.teamworkonline.com/baseball-jobs/northwoodsleague/bismarck-larks/partnerships-manager-2203239",
-  "location": "BISMARCK, ND",
-  "description": "Funatix Events · Entry Level",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203250",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Partnership Sales & Services Associate Event Staff - Watkins Glen Intl Speedway",
-  "url": "https://www.teamworkonline.com/motorsports-jobs/nascar/watkins-glen-international-speedway/partnership-sales-services-associate-event-staff-watkins-glen-intl-speedway-2203250",
-  "location": "Watkins Glen, NY",
-  "description": "Watkins Glen International Speedway · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203249",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Solution Architect (H/F/X)",
-  "url": "https://www.teamworkonline.com/sports-technology-jobs/vivenu-jobs/vivenu/solution-architect-h-f-x-2203249",
-  "location": "Paris, France",
-  "description": "vivenu · Director",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203247",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Events Operations Intern - Part-Time (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/events-operations-intern-part-time-2027-2028-season-2203247",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203248",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Business Analytics Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/business-analytics-intern-2027-2028-season-2203248",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203242",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Football Development Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/football-development-intern-2027-2028-season-2203242",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203243",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Digital Marketing & Media Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/digital-marketing-media-intern-2027-2028-season-2203243",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203244",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Mascot Program Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/mascot-program-intern-2027-2028-season-2203244",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203245",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Community Impact Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/community-impact-intern-2027-2028-season-2203245",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203246",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Consumer Sales Representative (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/consumer-sales-representative-2027-2028-season-2203246",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203241",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Graphic Design Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/graphic-design-intern-2027-2028-season-2203241",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (all sports, newest)::2203240",
-  "company": "TeamWork Online (all sports, newest)",
-  "title": "Events Intern (2027-2028 Season)",
-  "url": "https://www.teamworkonline.com/football-jobs/indianapolis-colts-jobs/indianapolis-colts/events-intern-2027-2028-season-2203240",
-  "location": "Indianapolis, IN",
-  "description": "Indianapolis Colts · Intern",
-  "posted": "",
-  "found": "2026-12-12T02:55:39+00:00"
- },
- {
-  "key": "TeamWork Online (NFL teams)::2203162",
-  "company": "TeamWork Online (NFL teams)",
-  "title": "Equipment Associate",
-  "url": "https://www.teamworkonline.com/football-jobs/footballjobs/jacksonville-jaguars/equipment-associate-2203162",
-  "location": "Jacksonville, FL",
-  "description": "Jacksonville Jaguars",
   "posted": "",
   "found": "2026-12-12T02:55:39+00:00"
  }
