@@ -12,6 +12,7 @@
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-director-of-business-and-finance-314064",
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-314075",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-head-coach-co-offensive-coordinator-314078",
   "Intercollegiate::https://intercollegiate.co/job/assistant-strength-and-conditioning-coach-314029",
   "Intercollegiate::https://intercollegiate.co/job/associate-director-of-athletics-development-314050",
@@ -22,7 +23,6 @@
   "Intercollegiate::https://intercollegiate.co/job/defensive-tackles-coach-314056",
   "Intercollegiate::https://intercollegiate.co/job/dh-first-assistant-coach-for-women-s-volleyball-314071",
   "Intercollegiate::https://intercollegiate.co/job/director-champions-4-life-314032",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/head-coach-men-s-golf-314066",
   "Intercollegiate::https://intercollegiate.co/job/hockey-summer-camp-student-counselor-master-2-undergraduate-314030",
   "Intercollegiate::https://intercollegiate.co/job/linebacker-coach-314054",
@@ -679,7 +679,6 @@
   "Miami Marlins::2195626",
   "Miami Marlins::2195633",
   "Miami Marlins::2195638",
-  "Miami Marlins::2199706",
   "Miami Marlins::2201263"
  ],
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?source=TeamWork&client=nyyanks&ccId=19000101_000001&cid=5ebae4fe-1105-47a5-b26d-e74868af6e86&lang=en_US&selectedMenuKey=CareerCenter": [
@@ -976,11 +975,8 @@
  ],
  "https://recruiting.ultipro.com/HOC10001BFLO/JobBoard/fe63f75a-e850-45d2-8772-63a210927fdc/?q=&o=postedDateDesc": [],
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0103272e-a631-4293-97b2-7da68f74bc1f&ccId=19000101_000001&type=MP&lang=en_US": [],
- "https://clevelandbrowns.isolvedhire.com/jobs/": [
-  "Cleveland Browns::https://clevelandbrowns.isolvedhire.com/jobs/1903521"
- ],
+ "https://clevelandbrowns.isolvedhire.com/jobs/": [],
  "greenhouse:denverbroncosteamllc": [
-  "Denver Broncos::5491572008",
   "Denver Broncos::5505757008",
   "Denver Broncos::5507333008",
   "Denver Broncos::5512986008"
