@@ -1,5 +1,45 @@
 [
  {
+  "key": "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
+  "company": "Intercollegiate",
+  "title": "Business Office Manager",
+  "url": "https://intercollegiate.co/job/business-office-manager-309697",
+  "location": "",
+  "description": "",
+  "posted": "",
+  "found": "2026-12-20T22:54:33+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204603",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Lift Electrical Technician Level 3",
+  "url": "https://www.teamworkonline.com/other-sports-jobs/copper-mountain-snow-jobs/copper-mountain-snow-jobs/lift-electrical-technician-level-3-2204603",
+  "location": "Copper Mountain, CO",
+  "description": "Copper Mountain · Entry Level",
+  "posted": "",
+  "found": "2026-12-20T22:54:33+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204601",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Culinary Cook/Cocinero",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/culinary-cook-cocinero-2204601",
+  "location": "Denver, CO",
+  "description": "Legends Global · Part Time",
+  "posted": "",
+  "found": "2026-12-20T22:54:33+00:00"
+ },
+ {
+  "key": "TeamWork Online (all sports, newest)::2204602",
+  "company": "TeamWork Online (all sports, newest)",
+  "title": "Suites Runner",
+  "url": "https://www.teamworkonline.com/arenas-facilities-jobs/asm-global-jobs/asm-global-jobs/suites-runner-2204602",
+  "location": "Denver, CO",
+  "description": "Legends Global · Part Time",
+  "posted": "",
+  "found": "2026-12-20T22:54:33+00:00"
+ },
+ {
   "key": "Washington Nationals::0339a448-5275-43f3-aad9-55b5403bba24",
   "company": "Washington Nationals",
   "title": "Minor League Physical Therapist",
@@ -9958,45 +9998,5 @@
   "description": "",
   "posted": "",
   "found": "2026-12-16T03:15:39+00:00"
- },
- {
-  "key": "Las Vegas Raiders::9201294182680_1",
-  "company": "Las Vegas Raiders",
-  "title": "Sales Associate (Downtown Summerlin Store)",
-  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58d2d945-3a8e-4bea-81f1-e18a4a93c137&ccId=19000101_000001&lang=en_US&jobId=9201294182680_1",
-  "location": "Henderson, NV",
-  "description": "",
-  "posted": "2026-12-15T04:04:00",
-  "found": "2026-12-15T07:47:34+00:00"
- },
- {
-  "key": "FanDuel::8447097",
-  "company": "FanDuel",
-  "title": "Staff Workplace AI Solutions Engineer",
-  "url": "https://www.fanduel.careers/open-positions?gh_jid=8447097",
-  "location": "New York City",
-  "description": "THE POSITION Our roster has an opening with your name on it As a Staff AI Solutions Engineer at FanDuel, you will own the technical vision for The Modern Agentic Workplace, the platforms, agents, and integrations that change how every FanDuel employee gets…",
-  "posted": "2026-12-14T16:30:45-05:00",
-  "found": "2026-12-15T07:47:34+00:00"
- },
- {
-  "key": "FanDuel::8473780",
-  "company": "FanDuel",
-  "title": "Commercial Analyst, Generosity Experimentation",
-  "url": "https://www.fanduel.careers/open-positions?gh_jid=8473780",
-  "location": "New York City",
-  "description": "THE POSITION Our roster has an opening with your name on it The Analyst, Generosity Experimentation will play a key role in driving our experimentation function across the entire Generosity portfolio. You'll work together with customer marketing teams to…",
-  "posted": "2026-12-14T16:23:29-05:00",
-  "found": "2026-12-15T07:47:34+00:00"
- },
- {
-  "key": "MLB League Office::8477167",
-  "company": "MLB League Office",
-  "title": "Manager, Broadcast Technology",
-  "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8477167",
-  "location": "New York, New York",
-  "description": "Major League Baseball is looking for a Manager, Broadcast Technology for the Broadcast Engineering team. This individual will play a key leadership role in developing new broadcast systems and workflows for broadcast engineering, replay technology (including…",
-  "posted": "2026-12-14T14:48:21-05:00",
-  "found": "2026-12-15T07:47:34+00:00"
  }
 ]
