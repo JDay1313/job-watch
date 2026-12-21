@@ -21,7 +21,7 @@
   "Intercollegiate::https://intercollegiate.co/job/associate-athletic-director-for-marketing-fan-engagement-314155",
   "Intercollegiate::https://intercollegiate.co/job/associate-athletic-director-of-facilities-grounds-314302",
   "Intercollegiate::https://intercollegiate.co/job/asst-athletic-trainer-a-314294",
-  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/head-football-coach-314300",
   "Intercollegiate::https://intercollegiate.co/job/health-and-performance-program-coordinator-314160",
   "Intercollegiate::https://intercollegiate.co/job/instructor-athletic-trainer-314157",
@@ -57,8 +57,6 @@
   "TeamWork Online (all sports, newest)::2204270",
   "TeamWork Online (all sports, newest)::2204271",
   "TeamWork Online (all sports, newest)::2204310",
-  "TeamWork Online (all sports, newest)::2204350",
-  "TeamWork Online (all sports, newest)::2204352",
   "TeamWork Online (all sports, newest)::2204353",
   "TeamWork Online (all sports, newest)::2204354",
   "TeamWork Online (all sports, newest)::2204355",
@@ -234,7 +232,9 @@
   "TeamWork Online (all sports, newest)::2204606",
   "TeamWork Online (all sports, newest)::2204607",
   "TeamWork Online (all sports, newest)::2204608",
-  "TeamWork Online (all sports, newest)::2204609"
+  "TeamWork Online (all sports, newest)::2204609",
+  "TeamWork Online (all sports, newest)::2204610",
+  "TeamWork Online (all sports, newest)::2204611"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -315,7 +315,6 @@
   "TeamWork Online (NFL teams)::2200913",
   "TeamWork Online (NFL teams)::2201232",
   "TeamWork Online (NFL teams)::2201233",
-  "TeamWork Online (NFL teams)::2201266",
   "TeamWork Online (NFL teams)::2201499",
   "TeamWork Online (NFL teams)::2201690",
   "TeamWork Online (NFL teams)::2201693",
@@ -594,7 +593,6 @@
  "greenhouse:philliesbaseballoperations": [
   "Philadelphia Phillies (Baseball Ops)::6967213003",
   "Philadelphia Phillies (Baseball Ops)::7751458003",
-  "Philadelphia Phillies (Baseball Ops)::8002979003",
   "Philadelphia Phillies (Baseball Ops)::8005783003",
   "Philadelphia Phillies (Baseball Ops)::8161594003",
   "Philadelphia Phillies (Baseball Ops)::8202811003",
