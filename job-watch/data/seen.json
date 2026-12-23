@@ -11,26 +11,26 @@
   "Teamworks::e07cdd09-6ad9-47c2-9322-3766405c3473"
  ],
  "https://intercollegiate.co/": [
-  "Intercollegiate::https://intercollegiate.co/job/administrative-assistant-student-athlete-academic-services-314349",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-football-314366",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-broadcast-operations-314343",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-football-athletic-performance-314342",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-314899",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-field-hockey-314888",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-coach-men-s-soccer-314889",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-for-business-affairs-314904",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-davidson-athletic-fund-for-communications-operations-314900",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
-  "Intercollegiate::https://intercollegiate.co/job/asst-volleyball-coach-314340",
-  "Intercollegiate::https://intercollegiate.co/job/athletic-mentors-temporary-clerical-314359",
-  "Intercollegiate::https://intercollegiate.co/job/athletics-head-line-cook-314345",
-  "Intercollegiate::https://intercollegiate.co/job/athletics-office-manager-athletics-department-314364",
-  "Intercollegiate::https://intercollegiate.co/job/athletics-tutor-student-clerical-314360",
-  "Intercollegiate::https://intercollegiate.co/job/brees-peer-support-tutor-student-clerical-314358",
-  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
-  "Intercollegiate::https://intercollegiate.co/job/coordinator-of-volleyball-operations-314367",
-  "Intercollegiate::https://intercollegiate.co/job/coordinator-ticket-office-314393",
-  "Intercollegiate::https://intercollegiate.co/job/dietitian-sports-314394",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-operations-football-314339",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-ticket-sales-314347",
-  "Intercollegiate::https://intercollegiate.co/job/sec-network-production-student-crew-member-314346",
-  "Intercollegiate::https://intercollegiate.co/job/tech-support-specialist-as7768-314363",
-  "Intercollegiate::https://intercollegiate.co/job/ticket-office-internship-intercollegiate-athletics-314387"
+  "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-314909",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-defensive-coordinator-314908",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-defensive-line-314907",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-offensive-coordinator-and-offensive-line-314906",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-baseball-coach-314901",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-tennis-coach-314903",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-soccer-coach-314911",
+  "Intercollegiate::https://intercollegiate.co/job/athletics-communications-officer-314890",
+  "Intercollegiate::https://intercollegiate.co/job/college-of-allied-health-strength-and-conditioning-assistant-coach-314912",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-development-athletics-314892",
+  "Intercollegiate::https://intercollegiate.co/job/graduate-assistant-track-and-field-314905",
+  "Intercollegiate::https://intercollegiate.co/job/head-coach-women-s-volleyball-314902",
+  "Intercollegiate::https://intercollegiate.co/job/head-men-s-soccer-coach-314910"
  ],
  "https://ncaamarket.ncaa.org/jobs?keywords=&place=": [
   "NCAA Market::change-8df923f12ca8"
@@ -42,12 +42,7 @@
   "TeamWork Online (all sports, newest)::2203657",
   "TeamWork Online (all sports, newest)::2204669",
   "TeamWork Online (all sports, newest)::2204695",
-  "TeamWork Online (all sports, newest)::2204699",
-  "TeamWork Online (all sports, newest)::2204701",
-  "TeamWork Online (all sports, newest)::2204702",
-  "TeamWork Online (all sports, newest)::2204703",
   "TeamWork Online (all sports, newest)::2204704",
-  "TeamWork Online (all sports, newest)::2204705",
   "TeamWork Online (all sports, newest)::2204711",
   "TeamWork Online (all sports, newest)::2204712",
   "TeamWork Online (all sports, newest)::2204713",
@@ -235,7 +230,12 @@
   "TeamWork Online (all sports, newest)::2204908",
   "TeamWork Online (all sports, newest)::2204909",
   "TeamWork Online (all sports, newest)::2204910",
-  "TeamWork Online (all sports, newest)::2204911"
+  "TeamWork Online (all sports, newest)::2204911",
+  "TeamWork Online (all sports, newest)::2204912",
+  "TeamWork Online (all sports, newest)::2204914",
+  "TeamWork Online (all sports, newest)::2204915",
+  "TeamWork Online (all sports, newest)::2204916",
+  "TeamWork Online (all sports, newest)::2204917"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -442,16 +442,10 @@
   "NFL League Office::5471368008",
   "NFL League Office::5473093008",
   "NFL League Office::5475915008",
-  "NFL League Office::5476696008",
-  "NFL League Office::5476742008",
-  "NFL League Office::5476745008",
-  "NFL League Office::5477047008",
   "NFL League Office::5477052008",
   "NFL League Office::5478015008",
   "NFL League Office::5479190008",
-  "NFL League Office::5483500008",
   "NFL League Office::5486481008",
-  "NFL League Office::5486980008",
   "NFL League Office::5492177008",
   "NFL League Office::5493517008",
   "NFL League Office::5493971008",
@@ -991,8 +985,7 @@
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58d2d945-3a8e-4bea-81f1-e18a4a93c137&ccId=19000101_000001&type=MP&lang=en_US": [
   "Las Vegas Raiders::9201243039244_1",
   "Las Vegas Raiders::9201294239879_1",
-  "Las Vegas Raiders::9201299362341_1",
-  "Las Vegas Raiders::9201317605142_5"
+  "Las Vegas Raiders::9201299362341_1"
  ],
  "https://www.paycomonline.net/v4/ats/web.php/portal/715F4103F5E4D572C92AFE85684343DC/career-page?jobSearchSettingsId=9272": [
   "New England Patriots (Kraft Group)::461636",
@@ -1181,7 +1174,6 @@
   "Sportradar::744000166953466",
   "Sportradar::744000166954509",
   "Sportradar::744000166965602",
-  "Sportradar::744000167000470",
   "Sportradar::744000167205969",
   "Sportradar::744000167405272",
   "Sportradar::744000167464722",
@@ -1191,7 +1183,9 @@
   "Sportradar::744000167880149",
   "Sportradar::744000168210794",
   "Sportradar::744000168219341",
-  "Sportradar::744000168534679"
+  "Sportradar::744000168534679",
+  "Sportradar::744000168677739",
+  "Sportradar::744000168713954"
  ],
  "greenhouse:prizepicks": [
   "PrizePicks::7768364003",
