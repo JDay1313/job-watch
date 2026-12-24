@@ -14,6 +14,7 @@
   "Intercollegiate::https://intercollegiate.co/job/academic-monitor-314954",
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-314966",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-women-s-soccer-314961",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-314952",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-wide-receivers-314967",
   "Intercollegiate::https://intercollegiate.co/job/assistant-general-counsel-athletics-314964",
@@ -21,9 +22,8 @@
   "Intercollegiate::https://intercollegiate.co/job/assistant-volleyball-coach-314968",
   "Intercollegiate::https://intercollegiate.co/job/assistant-women-s-soccer-coach-314957",
   "Intercollegiate::https://intercollegiate.co/job/associate-athletic-director-compliance-314963",
+  "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/behavioral-health-therapist-athletics-314970",
-  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-communications-men-s-basketball-314958",
   "Intercollegiate::https://intercollegiate.co/job/director-of-marketing-314969",
   "Intercollegiate::https://intercollegiate.co/job/manager-of-marketing-and-fan-engagement-kc-athletics-umkc-314953",
@@ -45,8 +45,6 @@
   "TeamWork Online (all sports, newest)::2204740",
   "TeamWork Online (all sports, newest)::2204742",
   "TeamWork Online (all sports, newest)::2204774",
-  "TeamWork Online (all sports, newest)::2204793",
-  "TeamWork Online (all sports, newest)::2204794",
   "TeamWork Online (all sports, newest)::2204795",
   "TeamWork Online (all sports, newest)::2204796",
   "TeamWork Online (all sports, newest)::2204797",
@@ -235,7 +233,9 @@
   "TeamWork Online (all sports, newest)::2205005",
   "TeamWork Online (all sports, newest)::2205006",
   "TeamWork Online (all sports, newest)::2205007",
-  "TeamWork Online (all sports, newest)::2205008"
+  "TeamWork Online (all sports, newest)::2205008",
+  "TeamWork Online (all sports, newest)::2205009",
+  "TeamWork Online (all sports, newest)::2205010"
  ],
  "https://www.teamworkonline.com/football-jobs/footballjobs/nfl-football-jobs": [
   "TeamWork Online (NFL teams)::2067455",
@@ -595,7 +595,6 @@
  "greenhouse:philliesbaseballoperations": [
   "Philadelphia Phillies (Baseball Ops)::6967213003",
   "Philadelphia Phillies (Baseball Ops)::7751458003",
-  "Philadelphia Phillies (Baseball Ops)::8005783003",
   "Philadelphia Phillies (Baseball Ops)::8161594003",
   "Philadelphia Phillies (Baseball Ops)::8215496003",
   "Philadelphia Phillies (Baseball Ops)::8242701003",
