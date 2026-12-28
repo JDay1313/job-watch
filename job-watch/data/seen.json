@@ -16,19 +16,19 @@
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-baseball-315402",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-athletics-marketing-promotions-315210",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-for-championship-resources-development-ap27-046-315403",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-volleyball-coach-for-hire-only-315214",
   "Intercollegiate::https://intercollegiate.co/job/assistant-women-s-volleyball-coach-315203",
   "Intercollegiate::https://intercollegiate.co/job/associate-assistant-coach-women-s-soccer-315204",
-  "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/asst-coach-women-s-soccer-315196",
   "Intercollegiate::https://intercollegiate.co/job/athletic-strength-conditioning-coach-315191",
   "Intercollegiate::https://intercollegiate.co/job/athletic-trainer-intercollegiate-athletics-315215",
-  "Intercollegiate::https://intercollegiate.co/job/athletics-video-producer-315190",
+  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
+  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/executive-operations-coordinator-315341",
   "Intercollegiate::https://intercollegiate.co/job/football-equipment-operations-315340",
   "Intercollegiate::https://intercollegiate.co/job/hourly-student-employment-assistant-learning-specialists-315213",
   "Intercollegiate::https://intercollegiate.co/job/physical-therapist-1-315339",
+  "Intercollegiate::https://intercollegiate.co/job/rodeo-coach-athletic-coach-315404",
   "Intercollegiate::https://intercollegiate.co/job/uh-assistant-volleyball-coach-women-0080240t-315338"
  ],
  "https://ncaamarket.ncaa.org/jobs?keywords=&place=": [
@@ -458,10 +458,10 @@
   "NFL League Office::5496907008",
   "NFL League Office::5501833008",
   "NFL League Office::5502088008",
-  "NFL League Office::5503765008",
   "NFL League Office::5504590008",
   "NFL League Office::5509958008",
   "NFL League Office::5512126008",
+  "NFL League Office::5512971008",
   "NFL League Office::5513020008"
  ],
  "https://nascar.wd1.myworkdayjobs.com/NASCAR": [
@@ -832,7 +832,8 @@
   "Chicago White Sox::886ac182-0aae-4c6b-84cd-85119b80fdc3",
   "Chicago White Sox::8f99a0a3-a634-4583-9b93-4de88451cc2e",
   "Chicago White Sox::bd37d820-b108-4004-ba82-2e6879beab67",
-  "Chicago White Sox::d733c927-7252-4996-99fa-fec7d444bf26"
+  "Chicago White Sox::d733c927-7252-4996-99fa-fec7d444bf26",
+  "Chicago White Sox::f524b213-5ca9-4eed-803a-35bea18873a7"
  ],
  "https://recruiting.ultipro.com/LOS1000LADOD/JobBoard/5365ad6e-23ff-4703-bb77-1e9451fb855e/?q=&o=postedDateDesc": [
   "Los Angeles Dodgers::20423a68-4102-4a60-929a-d562b37746ca",
@@ -865,6 +866,7 @@
  ],
  "https://recruiting2.ultipro.com/COL1047COLBA/JobBoard/17b65dc7-8957-462f-bbe5-957d054a4367/?q=&o=postedDateDesc": [
   "Colorado Rockies::394c2be2-bcd3-4f15-a1dc-08317fb3ac10",
+  "Colorado Rockies::ac35cf4b-c5a3-4d64-bd18-4b0e6f23a0e7",
   "Colorado Rockies::c02f334a-0394-44e4-8251-9949abc39918",
   "Colorado Rockies::d30bf212-9af0-4630-ba92-1f5003953b04",
   "Colorado Rockies::e6edf747-0a1e-4d17-a7a2-de74974bd065",
@@ -1054,7 +1056,6 @@
   "New England Patriots (Kraft Group)::588338",
   "New England Patriots (Kraft Group)::589312",
   "New England Patriots (Kraft Group)::589331",
-  "New England Patriots (Kraft Group)::592155",
   "New England Patriots (Kraft Group)::592569",
   "New England Patriots (Kraft Group)::592801",
   "New England Patriots (Kraft Group)::594254",
@@ -1076,9 +1077,9 @@
   "New England Patriots (Kraft Group)::599515",
   "New England Patriots (Kraft Group)::599857",
   "New England Patriots (Kraft Group)::600018",
-  "New England Patriots (Kraft Group)::600064",
   "New England Patriots (Kraft Group)::600077",
-  "New England Patriots (Kraft Group)::600094"
+  "New England Patriots (Kraft Group)::600094",
+  "New England Patriots (Kraft Group)::600978"
  ],
  "https://www2.seahawks.com/employment/openings/": [
   "Seattle Seahawks::change-421e5da194a2"
@@ -1169,7 +1170,6 @@
   "Sportradar::744000165823418",
   "Sportradar::744000165844263",
   "Sportradar::744000165971079",
-  "Sportradar::744000166010289",
   "Sportradar::744000166162419",
   "Sportradar::744000166162727",
   "Sportradar::744000166163029",
@@ -1210,17 +1210,18 @@
   "PrizePicks::7824471003",
   "PrizePicks::7984095003",
   "PrizePicks::7994778003",
-  "PrizePicks::7996240003",
   "PrizePicks::8033668003",
   "PrizePicks::8036120003",
   "PrizePicks::8036123003",
   "PrizePicks::8052480003",
+  "PrizePicks::8197632003",
   "PrizePicks::8201049003",
   "PrizePicks::8203413003",
   "PrizePicks::8208519003",
   "PrizePicks::8226840003",
   "PrizePicks::8237069003",
-  "PrizePicks::8238999003"
+  "PrizePicks::8238999003",
+  "PrizePicks::8243999003"
  ],
  "greenhouse:underdog": [
   "Underdog::4737024005",
