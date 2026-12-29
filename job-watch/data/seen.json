@@ -12,6 +12,7 @@
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-football-315531",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-womens-soccer-pt-315528",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-and-women-s-swimming-coach-natatorium-coordinator-315535",
   "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-basketball-coach-part-time-315532",
   "Intercollegiate::https://intercollegiate.co/job/assistant-strength-conditioning-coach-315542",
@@ -26,7 +27,6 @@
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-assistant-women-s-volleyball-coach-315544",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-athletics-facilities-assistant-special-events-coordinator-315543",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-marine-service-technician-315539",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-sport-performance-nutrition-football-315545",
   "Intercollegiate::https://intercollegiate.co/job/full-time-assistant-director-of-sports-information-and-communications-315534",
   "Intercollegiate::https://intercollegiate.co/job/women-s-volleyball-assistant-coach-315533"
@@ -643,6 +643,7 @@
   "Washington Nationals::48dcf8cb-8cf0-41db-915a-bfcbf9062cfb",
   "Washington Nationals::4d6f68fb-3ae7-45d3-b652-edec09ffe661",
   "Washington Nationals::4e2cb8be-c126-42d3-b39c-52a4a1a442a7",
+  "Washington Nationals::528ea71d-673a-4aae-af91-5817eace29ec",
   "Washington Nationals::5e8a94c9-aefb-45aa-a07b-fc25c58c1b43",
   "Washington Nationals::60347683-5dee-4687-9939-abefd6321734",
   "Washington Nationals::67de1026-1688-49e0-8604-c3e23914f4df",
@@ -1004,7 +1005,8 @@
   "Las Vegas Raiders::9201243039244_1",
   "Las Vegas Raiders::9201294239879_1",
   "Las Vegas Raiders::9201299362341_1",
-  "Las Vegas Raiders::9201353982349_3"
+  "Las Vegas Raiders::9201353982349_3",
+  "Las Vegas Raiders::9201359469527_22"
  ],
  "https://www.paycomonline.net/v4/ats/web.php/portal/715F4103F5E4D572C92AFE85684343DC/career-page?jobSearchSettingsId=9272": [
   "New England Patriots (Kraft Group)::461636",
@@ -1040,7 +1042,6 @@
   "New England Patriots (Kraft Group)::574352",
   "New England Patriots (Kraft Group)::574831",
   "New England Patriots (Kraft Group)::576322",
-  "New England Patriots (Kraft Group)::577212",
   "New England Patriots (Kraft Group)::577449",
   "New England Patriots (Kraft Group)::577759",
   "New England Patriots (Kraft Group)::577883",
@@ -1203,7 +1204,8 @@
   "Sportradar::744000168677739",
   "Sportradar::744000168718809",
   "Sportradar::744000168721079",
-  "Sportradar::744000169043049"
+  "Sportradar::744000169043049",
+  "Sportradar::744000169235439"
  ],
  "greenhouse:prizepicks": [
   "PrizePicks::7768364003",
@@ -1230,7 +1232,8 @@
   "Underdog::4755714005",
   "Underdog::4757366005",
   "Underdog::4757368005",
-  "Underdog::4766815005"
+  "Underdog::4766815005",
+  "Underdog::4767416005"
  ],
  "ashby:sleeper": [
   "Sleeper::0df044af-b10f-4d75-8fc5-af16f1aabe7d",
@@ -1340,7 +1343,6 @@
   "FanDuel::8349867",
   "FanDuel::8351122",
   "FanDuel::8352031",
-  "FanDuel::8356774",
   "FanDuel::8356782",
   "FanDuel::8356784",
   "FanDuel::8356786",
