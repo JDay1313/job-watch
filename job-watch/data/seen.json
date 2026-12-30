@@ -1,5 +1,6 @@
 {
  "ashby:teamworks": [
+  "Teamworks::165b6ecf-c32e-4fdd-9adc-e70f133af3bf",
   "Teamworks::29a764a2-61c0-4e8a-8d0a-d8b1fc3aee4b",
   "Teamworks::4868df15-07a1-4c19-a2c6-1401038de14c",
   "Teamworks::5c1c1de7-2130-4af6-b3a7-9ce04b2d3ca0",
@@ -12,7 +13,6 @@
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-football-315531",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-womens-soccer-pt-315528",
-  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-and-women-s-swimming-coach-natatorium-coordinator-315535",
   "Intercollegiate::https://intercollegiate.co/job/assistant-men-s-basketball-coach-part-time-315532",
   "Intercollegiate::https://intercollegiate.co/job/assistant-strength-conditioning-coach-315542",
@@ -24,6 +24,7 @@
   "Intercollegiate::https://intercollegiate.co/job/asst-coach-315540",
   "Intercollegiate::https://intercollegiate.co/job/asst-coach-315541",
   "Intercollegiate::https://intercollegiate.co/job/athletic-trainer-outreach-ukhc-315536",
+  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-assistant-women-s-volleyball-coach-315544",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-athletics-facilities-assistant-special-events-coordinator-315543",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-marine-service-technician-315539",
@@ -1059,7 +1060,6 @@
   "New England Patriots (Kraft Group)::589312",
   "New England Patriots (Kraft Group)::589331",
   "New England Patriots (Kraft Group)::592569",
-  "New England Patriots (Kraft Group)::592801",
   "New England Patriots (Kraft Group)::594254",
   "New England Patriots (Kraft Group)::594686",
   "New England Patriots (Kraft Group)::594831",
@@ -1081,7 +1081,9 @@
   "New England Patriots (Kraft Group)::600018",
   "New England Patriots (Kraft Group)::600077",
   "New England Patriots (Kraft Group)::600094",
-  "New England Patriots (Kraft Group)::600978"
+  "New England Patriots (Kraft Group)::600978",
+  "New England Patriots (Kraft Group)::601652",
+  "New England Patriots (Kraft Group)::601665"
  ],
  "https://www2.seahawks.com/employment/openings/": [
   "Seattle Seahawks::change-421e5da194a2"
@@ -1319,12 +1321,10 @@
   "FanDuel::8258621",
   "FanDuel::8258623",
   "FanDuel::8267156",
-  "FanDuel::8267158",
   "FanDuel::8283232",
   "FanDuel::8301034",
   "FanDuel::8302415",
   "FanDuel::8303304",
-  "FanDuel::8314961",
   "FanDuel::8319213",
   "FanDuel::8319289",
   "FanDuel::8325673",
@@ -1368,11 +1368,8 @@
   "FanDuel::8406611",
   "FanDuel::8406613",
   "FanDuel::8406615",
-  "FanDuel::8407303",
   "FanDuel::8412171",
   "FanDuel::8412180",
-  "FanDuel::8413926",
-  "FanDuel::8413927",
   "FanDuel::8414032",
   "FanDuel::8414034",
   "FanDuel::8417705",
@@ -1394,7 +1391,8 @@
   "FanDuel::8487329",
   "FanDuel::8488247",
   "FanDuel::8496318",
-  "FanDuel::8499479"
+  "FanDuel::8499479",
+  "FanDuel::8509160"
  ],
  "https://www.disneycareers.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22custom_fields.IndustryCustomField%22,%22value%22:%22ESPN%22%7D]": [
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/bristol/director-talent-negotiations/391/104728763280",
@@ -1405,7 +1403,6 @@
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/charlotte/supervising-real-time-graphics-developer/391/102295078192",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/connecticut/recurring-remote-hair-and-makeup-artist/391/104124366912",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/los-angeles/associate-director-ii/391/103401399328",
-  "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/missouri/remote-production-support/391/104137176400",
   "ESPN (Disney Careers)::https://www.disneycareers.com/en/job/rhode-island/remote-associate-director/391/104137179808"
  ],
  "https://daiwa.us/pages/careers-page": [
