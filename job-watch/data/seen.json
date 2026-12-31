@@ -12,13 +12,13 @@
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-athletic-trainer-315729",
   "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-player-personnel-315732",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-fencing-coach-duke-athletics-315730",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-defensive-line-athletics-315652",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-outside-linebackers-athletics-315651",
   "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-marine-service-technician-315539",
   "Intercollegiate::https://intercollegiate.co/job/defensive-special-teams-assistant-coach-football-315655",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-recruiting-and-player-personnel-315656",
   "Intercollegiate::https://intercollegiate.co/job/director-of-sport-performance-nutrition-football-315545",
   "Intercollegiate::https://intercollegiate.co/job/football-coach-offensive-coordinator-315653",
@@ -461,8 +461,7 @@
   "NFL League Office::5504590008",
   "NFL League Office::5509958008",
   "NFL League Office::5512126008",
-  "NFL League Office::5512971008",
-  "NFL League Office::5513020008"
+  "NFL League Office::5512971008"
  ],
  "https://nascar.wd1.myworkdayjobs.com/NASCAR": [
   "NASCAR::/job/Avondale-AZ/Account-Executive--Group-Sales_JR14435",
@@ -865,6 +864,7 @@
   "San Francisco Giants::e748d780-dd2e-4adc-8e75-c9939f72ef36"
  ],
  "https://recruiting2.ultipro.com/COL1047COLBA/JobBoard/17b65dc7-8957-462f-bbe5-957d054a4367/?q=&o=postedDateDesc": [
+  "Colorado Rockies::22ef8ee8-eca3-4279-9256-d8675abbef99",
   "Colorado Rockies::394c2be2-bcd3-4f15-a1dc-08317fb3ac10",
   "Colorado Rockies::ac35cf4b-c5a3-4d64-bd18-4b0e6f23a0e7",
   "Colorado Rockies::c02f334a-0394-44e4-8251-9949abc39918",
@@ -949,9 +949,7 @@
   "Tampa Bay Rays::9201878077980_4",
   "Tampa Bay Rays::9201878090769_2"
  ],
- "greenhouse:philadelphiaeagles": [
-  "Philadelphia Eagles::4736149006"
- ],
+ "greenhouse:philadelphiaeagles": [],
  "https://recruiting2.ultipro.com/ARI1001CARD/JobBoard/bfe37693-2c0a-46b6-af4e-f984b08a8e7f/?q=&o=postedDateDesc": [
   "Arizona Cardinals::19113bf1-2af0-42c9-bfc1-bb844f59067e",
   "Arizona Cardinals::286e036a-d7e9-4762-87aa-5ca6c22b2859",
@@ -1085,7 +1083,8 @@
   "New England Patriots (Kraft Group)::601996",
   "New England Patriots (Kraft Group)::602215",
   "New England Patriots (Kraft Group)::602230",
-  "New England Patriots (Kraft Group)::602256"
+  "New England Patriots (Kraft Group)::602256",
+  "New England Patriots (Kraft Group)::602298"
  ],
  "https://www2.seahawks.com/employment/openings/": [
   "Seattle Seahawks::change-421e5da194a2"
