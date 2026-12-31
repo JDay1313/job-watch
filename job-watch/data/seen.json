@@ -12,16 +12,16 @@
  "https://intercollegiate.co/": [
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-baseball-315646",
   "Intercollegiate::https://intercollegiate.co/job/assistant-coach-row-315657",
+  "Intercollegiate::https://intercollegiate.co/job/assistant-director-of-sports-medicine-309239",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-defensive-line-athletics-315652",
   "Intercollegiate::https://intercollegiate.co/job/assistant-football-coach-outside-linebackers-athletics-315651",
   "Intercollegiate::https://intercollegiate.co/job/assistant-strength-conditioning-coach-315542",
-  "Intercollegiate::https://intercollegiate.co/job/associate-director-sports-medicine-softball-312100",
   "Intercollegiate::https://intercollegiate.co/job/asst-coach-315538",
+  "Intercollegiate::https://intercollegiate.co/job/business-office-manager-309697",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-assistant-women-s-volleyball-coach-315544",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-athletics-facilities-assistant-special-events-coordinator-315543",
   "Intercollegiate::https://intercollegiate.co/job/casual-hire-marine-service-technician-315539",
   "Intercollegiate::https://intercollegiate.co/job/defensive-special-teams-assistant-coach-football-315655",
-  "Intercollegiate::https://intercollegiate.co/job/director-of-athletic-video-productions-310671",
   "Intercollegiate::https://intercollegiate.co/job/director-of-recruiting-and-player-personnel-315656",
   "Intercollegiate::https://intercollegiate.co/job/director-of-sport-performance-nutrition-football-315545",
   "Intercollegiate::https://intercollegiate.co/job/football-coach-offensive-coordinator-315653",
@@ -773,7 +773,6 @@
   "Pittsburgh Pirates::31efa4d6-1a4c-4ba2-a6dc-7d9e00d19a98",
   "Pittsburgh Pirates::3649bf19-2136-4b04-be82-4a12a8a130ad",
   "Pittsburgh Pirates::54af5945-0679-445e-a715-9c245fb609ad",
-  "Pittsburgh Pirates::5df61bf7-6829-4d1d-92a2-57786ea43a87",
   "Pittsburgh Pirates::5f60997b-7759-412e-a50e-55781677090c",
   "Pittsburgh Pirates::6dacf066-0d7c-4534-a6b1-a7f9d857dece",
   "Pittsburgh Pirates::7745ccd5-238c-4b4d-a7bf-fc5ca10f1af6",
@@ -885,6 +884,7 @@
   "Los Angeles Angels::90f9602a-2b0b-45b6-b118-c1af04690329",
   "Los Angeles Angels::96c80558-52ec-42a3-a031-c1797c245f15",
   "Los Angeles Angels::9e699c46-ec67-4d35-a1f4-b00417b02e81",
+  "Los Angeles Angels::a1974b5f-3b27-432d-a2e5-5f9dec446bdc",
   "Los Angeles Angels::b4bd8529-2b71-4908-ac7c-2c8f013cf623",
   "Los Angeles Angels::b96d45f7-f5d2-40d7-ba8d-637c1ddd8aaa",
   "Los Angeles Angels::ccf9faf4-ff18-451f-af60-eabc59271137",
@@ -920,13 +920,11 @@
   "Texas Rangers::/job/Dallas-TX/Part-Time-Youth-Academy-Coach_R2387"
  ],
  "greenhouse:athleticsbaseballops": [
-  "Athletics (Baseball Ops)::8841934002",
   "Athletics (Baseball Ops)::8901569002",
   "Athletics (Baseball Ops)::8925717002",
   "Athletics (Baseball Ops)::8925909002",
   "Athletics (Baseball Ops)::8925931002",
   "Athletics (Baseball Ops)::8937224002",
-  "Athletics (Baseball Ops)::8937236002",
   "Athletics (Baseball Ops)::8948325002",
   "Athletics (Baseball Ops)::8967791002",
   "Athletics (Baseball Ops)::8971144002",
@@ -934,7 +932,6 @@
   "Athletics (Baseball Ops)::8971837002",
   "Athletics (Baseball Ops)::8972843002",
   "Athletics (Baseball Ops)::8972848002",
-  "Athletics (Baseball Ops)::8981436002",
   "Athletics (Baseball Ops)::8985574002"
  ],
  "https://mariners.wd5.myworkdayjobs.com/en-US/Mariners": [
@@ -1084,7 +1081,8 @@
   "New England Patriots (Kraft Group)::600094",
   "New England Patriots (Kraft Group)::600978",
   "New England Patriots (Kraft Group)::601652",
-  "New England Patriots (Kraft Group)::601665"
+  "New England Patriots (Kraft Group)::601665",
+  "New England Patriots (Kraft Group)::601996"
  ],
  "https://www2.seahawks.com/employment/openings/": [
   "Seattle Seahawks::change-421e5da194a2"
@@ -1339,7 +1337,6 @@
   "FanDuel::8346939",
   "FanDuel::8348296",
   "FanDuel::8348330",
-  "FanDuel::8349863",
   "FanDuel::8349867",
   "FanDuel::8351122",
   "FanDuel::8352031",
@@ -1353,7 +1350,6 @@
   "FanDuel::8368188",
   "FanDuel::8368191",
   "FanDuel::8372490",
-  "FanDuel::8374991",
   "FanDuel::8386162",
   "FanDuel::8393495",
   "FanDuel::8396287",
